@@ -1,0 +1,2 @@
+# A-STUDY-ON-AWARENESS-AND-PERCEPTION-OF-BUSINESS-ANALYTICS-FOR-GAINING-COMPETITIVE-ADVANTAGE-
+Designed and implemented questionnaires, and observational methods for data collection. Applied statistical and analytical techniques to evaluate factors such as awareness levels, perceived industry relevance of Business Analytics. Found that marketing is recognized domain for analytics, with strong preference toward roles like Business Analyst.
